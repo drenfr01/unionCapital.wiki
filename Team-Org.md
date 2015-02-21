@@ -8,9 +8,3 @@ Monday - Wednesday: 6:30 to 9:30
 Practices:
 - branch everything, pull request back to master. Pull master into your branch before merging
 - write integration tests with CasperJS
-
-
-To-Dos:
-- calendar invites (Duncan)
-- create task list (all)
-- 
