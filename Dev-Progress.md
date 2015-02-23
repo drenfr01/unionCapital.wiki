@@ -5,4 +5,5 @@
 * redoing the layout to have clean navbar templates (e.g. 1 template per role)
 * setup the skeletons of a few screens
 * redid the member home screen a little
+* redid file structure in client to remove views/ and break things out into admin, member, common
 
