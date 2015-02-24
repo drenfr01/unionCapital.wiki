@@ -1,3 +1,9 @@
+# 2-23-2015
+## Duncan
+* Added additional elements into signup page, added collections and fixture data to support them
+* added member profile page (not styled yet)
+* added link to that profile under sign-in / sign-out button
+
 # 2-22-2015
 ## Duncan
 * Added some additional tests
