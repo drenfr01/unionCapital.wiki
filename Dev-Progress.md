@@ -1,3 +1,18 @@
+# 3-02-2015
+## Duncan
+* added in houston:admin to control small collections (e.g. organizations, income brackets, etc.)
+* created new accordian style event calendar with search box. Integrated previously existing RSVP
+and event details page into it
+
+# 2-28-2015
+## Drew
+* updated customer home page
+* added in vagrant setup files and robomongo (for vagrant)
+
+# 2-23-2015
+## Duncan
+* created searchable, dynamic table for super admins to search members
+
 # 2-23-2015
 ## Duncan
 * Added additional elements into signup page, added collections and fixture data to support them
