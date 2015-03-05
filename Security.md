@@ -1,3 +1,17 @@
+# Router Based Security
+
+I think to keep it simple we'll try whitelisting security.
+So basically apply 3 separate onBeforeActions, with each one 
+corresponding to a different role (member, partnerAdmin, superAdmin)
+
+This means that if you add a new route (roughly corresponding to a new template typically),
+you MUST whitelist it under the appropriate onBeforeAction function.
+
+Likewise, if you add a new role you have to explicitly give it access to certain
+routes. 
+
+Hopefully this means that if we screw up, we'll screw by being overly restrictive.
+
 # Super-Admin
 - only group that can create admins  
 - can add points not tied to an event 
