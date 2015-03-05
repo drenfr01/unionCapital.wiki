@@ -2,7 +2,9 @@
 
 I think to keep it simple we'll try whitelisting security.
 So basically apply 3 separate onBeforeActions, with each one 
-corresponding to a different role (member, partnerAdmin, superAdmin)
+corresponding to a different role (member, partnerAdmin, superAdmin).
+
+As the title of this section suggests, this is done via IronRouter in the router.js file
 
 This means that if you add a new route (roughly corresponding to a new template typically),
 you MUST whitelist it under the appropriate onBeforeAction function.
