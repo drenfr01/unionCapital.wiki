@@ -1,5 +1,3 @@
-Panel Styling
-
 Wrap every page with form or modular content in
 ```
 <div class="col-xs-12 col-md-6 col-md-offset-3 text-center">
