@@ -27,4 +27,3 @@ This also works:
   </div>
 </div>
 ```
-Be sure to add an id to reference the panel.
