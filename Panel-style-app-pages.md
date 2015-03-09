@@ -17,7 +17,7 @@ For a panel to act as a link, you need to add a few elements. Wrap all content i
 <div class="row">
   <div class="col-xs-12">
     <a href="#">
-      <div class="col-xs-12 col-md-6 col-md-offset-3 page-panel id=????>
+      <div class="col-xs-12 col-md-6 col-md-offset-3 page-panel" id=????>
         ...
       </div>
     </a>
