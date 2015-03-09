@@ -12,7 +12,7 @@ To create panels, wrap each element in
 </div>
 ```
 
-For a panel to act as a link, you need to add the `panel-link' class to the element. Be sure to include an ID to reference in Meteor.events().
+For a panel to act as a link, you need to add the `panel-link` class to the element. Be sure to include an ID to reference in Meteor.events().
 
 
 This also works:
