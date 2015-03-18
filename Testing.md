@@ -1,4 +1,4 @@
-Here are the test setup scripts for use on Codeship:
+###Codeship
 
 Setup script:
 ```
@@ -14,3 +14,12 @@ chmod +x codeship_test_script.sh
 cd ../
 ./tests/codeship_test_script.sh
 ```
+
+###Local Testing    
+If you are using Linux, use these commands: 
+```
+sudo npm install -g phantomjs
+sudo npm install -g casperjs
+sudo apt-get install -y libfontconfig
+```
+Then, from the `/meteor` folder, run `./tests/codeship_test_script.sh`
