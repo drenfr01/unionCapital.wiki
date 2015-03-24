@@ -18,6 +18,7 @@ cd ../
 ###Local Testing    
 If you are using Linux, use these commands: 
 ```
+sudo npm install -g npm
 sudo npm install -g phantomjs
 sudo npm install -g casperjs
 sudo apt-get install -y libfontconfig
