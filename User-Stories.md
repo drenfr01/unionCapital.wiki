@@ -2,9 +2,7 @@ There are 6 possible use cases for a member who is searching for and tracking ev
 
 ## Check-In Screen Use Cases
 
-***
-
-**1. A Person who is checking in at an actual event **
+***1. A Person who is checking in at an actual event ***
 * (Recognized location, Recognized Current Event)
 * Similar to a "Punch-Card", there is no approval needed
 
@@ -18,8 +16,6 @@ There are 6 possible use cases for a member who is searching for and tracking ev
 
 ## Calendar Screen Use Cases
 
-***
-
 
 **1. A Person who is checking in for a past event**
 * (Unrecognized location, Recognized Past Event)
@@ -32,6 +28,7 @@ There are 6 possible use cases for a member who is searching for and tracking ev
 **3. Person who wants to plan their week- just wants to view the calendar**
 * (location N/A, Event N/A)
 
+### Other Calendar thoughts
 * The calendar default will be + 1 week from today, with an additional option to view -1 week from today's events.  
 * All future events on the calendar will include an 'RSVP' button.
 * All past events on the calendar will include either an 'I attended' message, or 'Submit proof of attendance' button.
