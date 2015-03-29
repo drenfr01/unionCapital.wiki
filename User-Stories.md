@@ -7,9 +7,11 @@ There are 6 possible use cases for a member who is searching for and tracking ev
 **1. A Person who is checking in at an actual event **
 * (Recognized location, Recognized Current Event)
 * Similar to a "Punch-Card", there is no approval needed
+
 **2. A Person who is checking into an ad-hoc event at a recognized location**
 * (Recognized location, Non-recognized Event)
 * Member uploads photo and details, Requires Partner Admin approval
+
 **3. A Person who is checking into an ad-hoc event at an unrecognized location**
 * (Unrecognized location, Non-recognized Event)
 * Member uploads photo and details(including date?), Requires Super Admin approval
@@ -22,9 +24,11 @@ There are 6 possible use cases for a member who is searching for and tracking ev
 **1. A Person who is checking in for a past event**
 * (Unrecognized location, Recognized Past Event)
 * Partners will delineate which documents they require as proof- possibly allowing partners to add their own docs?
+
 **2. Person who is RSVP-ing to a future event**
 * (location N/A, Recognized Future Event)
 * These events will shoot straight to the top of the check-in screen at the actual event date?
+
 **3. Person who wants to plan their week- just wants to view the calendar**
 * (location N/A, Event N/A)
 
