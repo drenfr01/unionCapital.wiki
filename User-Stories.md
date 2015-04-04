@@ -1,3 +1,12 @@
+## Final Event/Location Logic
+
+* Everything handled through Events
+* When partnerAdmin / super Admin creates event, it's "recognized location"
+* if user checks within X meters from a recognized location, approval is routed to partner admin
+* if their further away, or geolocation fails, routed to super admin
+* if partner admin wants to create "recognized location", e.g. a park, they can create a dummy event in the past at that location
+* for 2.0, we need to figure out how to more gracefully handle this
+
 There are 6 possible use cases for a member who is searching for and tracking events. Based upon the case, Members will use either the Check-In Screen or the Calendar Function.
 
 ## Check-In Screen Use Cases
