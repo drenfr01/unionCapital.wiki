@@ -1,17 +1,16 @@
 # **Hidden location concept (Address & GPS) vs User Facing Location Concept**
 
-## Hidden location concept
-* Creation of Event (by Admin) creates & defines hidden location.
-* Keep a database of known addresses. 
-* Creating events cause locations to be recognized (ex. Create a dummy event 2 months in the past to add a location to database.) 
+## Locations derived from Events
+* Location data is stored separately for each event that is created
+* Once an official event (non ad-hoc) is created, that location will be considered 'recognized' 
+* To have a location become recognized, partner admins can create a dummy event sometime in the past to add a location to database
 
 
-## User Facing Location
-* Users will submit their location when submitting an ad-hoc events
-* The unrecognized ad-hoc flag will send their approval to super-admin
-* Super-admin can add ad-hoc location to database of accepted locations
-* Future ad-hoc events will point to that location
-
+## Ad-Hoc Events
+* Users will provide their location through GPS geolocation when submitting an ad-hoc event
+* The user's location will be checked against all events in the database 
+* If any past or future recognized event has an address within 100 yards of the user's current location, the event will be send to the user's partner admin for approval
+* If the above condition is not met, the ad-hoc event will be sent to a super-admin for approval
 
 
 ## Lingering Questions and Ideas
