@@ -1,9 +1,9 @@
 # **Hidden location concept (Address & GPS) vs User Facing Location Concept**
 
 ## Locations derived from Events
-* Location data is stored separately for each event that is created
-* Once an official event (non ad-hoc) is created, that location will be considered 'recognized' 
-* To have a location become recognized, partner admins can create a dummy event sometime in the past to add a location to database
+* Location data *not* is stored separately for each event that is created
+* Once an official event (non ad-hoc) is created, that location of the event will be considered 'recognized' 
+* To have a location not associated with an event become recognized, partner admins can create a dummy event sometime in the past 
 
 
 ## Ad-Hoc Events
