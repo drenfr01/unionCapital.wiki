@@ -11,7 +11,7 @@
 * If the above condition is not met, the ad-hoc event will be sent to a super-admin for approval
 
 ## Decision Tree
-
+![Decision Tree](https://github.com/drenfr01/unionCapital/blob/master/docs/decision_tree.png)
 
 ## Lingering Questions and Ideas
 *** Super Admin should see everything in the approval process**
