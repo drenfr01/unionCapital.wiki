@@ -1,7 +1,7 @@
 # Robomongo with vagrant
 Forward port 3001 in the config
 
-BIND_IP=0.0.0.0 meteor to run project    
+Type `BIND_IP=0.0.0.0 meteor` to run project    
 
 ### Connection settings   
 **Connection tab:**    
