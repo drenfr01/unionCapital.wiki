@@ -1,8 +1,11 @@
 ## Deploying to Modulus
 
 `$ cd <project>/meteor`
+
 `$ pull-code`
+
 `$ modulus deploy`
+
 Check site availability, potentially `$ modulus logs`
 
 ## Bootstrapping users
