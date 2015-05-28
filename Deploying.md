@@ -1,10 +1,13 @@
 ## Deploying to Modulus
 
-`$ cd <project>/meteor`
+    $ cd <project>/meteor
+    $ pull-code
+    $ modulus deploy
+    Please choose which project to use:
+      1) Union Capital QA
+      2) UnionCapital
+    [?] project 1
 
-`$ pull-code`
-
-`$ modulus deploy`
 
 Check site availability, potentially `$ modulus logs`
 
