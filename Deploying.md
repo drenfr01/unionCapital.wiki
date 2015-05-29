@@ -7,7 +7,7 @@
       1) Union Capital QA
       2) UnionCapital
     [?] project 1
-
+    $ cat private/<env>-settings.json # Then paste this into the modulus admin
 
 Check site availability, potentially `$ modulus logs`
 
