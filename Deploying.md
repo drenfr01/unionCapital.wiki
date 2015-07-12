@@ -15,6 +15,6 @@ Check site availability, potentially `$ modulus logs`
 
 * Sign up as a normal user
 * `mongo proximus.modulusmongo.net:27017/dAxiro2j -u <user> -p <pass>`
-* `db.users.find().pretty()` Then grab the user id you want
+* `db.users.find({"profile.firstName": 'Tyler'}).pretty()` Then grab the user id you want
 * `db.users.update({_id: "<USERID>"}, {$set: {roles: ['admin']}})`
 * navigate to /admin, for the first person it allows you to "Claim Admin", not sure how we will do any more
