@@ -11,6 +11,6 @@ I haven't quite decided how to handle:
 ### Helpful:
 If you see: Not migrating, control is locked
 
-meteor mongo
-db.migrations.update({_id:"control"}, {$set:{"locked":false}});
-exit
+    $ meteor mongo
+    > db.migrations.update({_id:"control"}, {$set:{"locked":false}});
+    > exit
