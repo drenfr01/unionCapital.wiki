@@ -1,4 +1,4 @@
-Consider this page in beta until we have done a few of these migrations (7/12/15).
+** Consider this page in beta until we have done a few of these migrations (7/12/15). ** 
 
 We are using: https://github.com/percolatestudio/meteor-migrations
 
