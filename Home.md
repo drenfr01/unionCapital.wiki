@@ -1,7 +1,7 @@
 Welcome to the unionCapital wiki!
 
 Environment Status:
-QA - v2.1.4
+QA - v2.1.4  
 Prod - v2.1.4
 
 v2.1 = last production deploy before v2.1.4
