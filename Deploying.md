@@ -18,3 +18,10 @@ Check site availability, potentially `$ modulus logs`
 * `db.users.find({"profile.firstName": 'Tyler'}).pretty()` Then grab the user id you want
 * `db.users.update({_id: "<USERID>"}, {$set: {roles: ['admin']}})`
 * navigate to /admin, for the first person it allows you to "Claim Admin", not sure how we will do any more
+
+## Moving QA to Prod Database  
+* Backup the database from Prod to your local machine: mongodump -h proximus.modulusmongo.net -u user -p pass --authenticationDatabase dbId --db dbId
+* Name the backup something other than generic "dump" to prevent mistakes
+* Restore the database from your local to QA:
+mongorestore -h proximus.modulusmongo.net -u user -p pass
+  --authenticationDatabase dbId --db dbId path/to/dump
