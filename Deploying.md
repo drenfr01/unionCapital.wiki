@@ -2,12 +2,8 @@
 
     $ cd <project>/meteor
     $ pull-code
-    $ modulus deploy
-    Please choose which project to use:
-      1) Union Capital QA
-      2) UnionCapital
-    [?] project 1
-    $ cat private/<env>-settings.json # Then paste this into the modulus admin
+    $ bash deployModulus.sh
+    # Follow prompts: branch names should be 'origin/<branch>' unless you intentionally want to deploy a local change
 
 Check site availability, potentially `$ modulus logs`
 
