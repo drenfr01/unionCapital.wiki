@@ -1,3 +1,15 @@
+1. delete all images older than 1 week ago in QA
+2. ensure QA still functional
+3. make that same deletion on Prod
+4. ensure Prod still functional
+5. backup QA database
+6. restore QA database to compose
+7. modify QA settings
+8. upload v2.2 to QA
+9. test out Amazon S3, compose database 
+10. compare performance
+
+
 Outstanding Issues:
 - all major issues in GitHub
 
