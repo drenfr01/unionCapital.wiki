@@ -1,3 +1,4 @@
+0. change QA settings back to modulus
 1. delete all images older than 1 week ago in QA
 2. ensure QA still functional
 3. make that same deletion on Prod
