@@ -1,5 +1,6 @@
 0. change QA settings back to modulus
 1. delete all images older than 1 week ago in QA
+Images.find({"metadata.submissionTime": {$lte: new Date("2015-07-25")}}).count()
 2. ensure QA still functional
 3. make that same deletion on Prod
 4. ensure Prod still functional
