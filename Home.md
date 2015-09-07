@@ -6,6 +6,6 @@ Prod - v2.3
 
 Services Used:  
 Kadira  
-Modulus
-Compose
-S3
+Modulus  
+Compose  
+S3  
