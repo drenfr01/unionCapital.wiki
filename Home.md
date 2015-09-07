@@ -1,9 +1,11 @@
 Welcome to the unionCapital wiki!
 
 Environment Status:
-QA - v2.2  
-Prod - v2.2
+QA - v2.3
+Prod - v2.3
 
 Services Used:  
 Kadira  
 Modulus
+Compose
+S3
