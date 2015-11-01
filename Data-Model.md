@@ -18,4 +18,6 @@ transactionDate: date when transaction document created, auto-generated
 event.eventDate: date when event occurred, entered by user. 
 
 deleteInd: indicates a logical deletion. Ignore any records marked with "True"
+
+eventId: ignore, internal use only
  
