@@ -1,8 +1,11 @@
 Transactions:
 
 _id: unique identifier per transaction, used as link  
+
 userId: ucb member/admin unique id  
-hoursSpent: amount of time a person spent at an event, self-reported
+
+hoursSpent: amount of time a person spent at an event, self-reported  
+
 eventDuration: amount of time the event was scheduled for, set by admin. Will be the same as hoursSpent for ad-hoc  
 
 pendingEventName: ignore, internal 
