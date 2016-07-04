@@ -18,7 +18,8 @@ Check site availability, potentially `$ modulus logs`
 ## Backing Up Prod Database to QA  
 * Backup the database from Prod to your local machine: mongodump -h proximus.modulusmongo.net -u user -p pass --authenticationDatabase dbId --db dbId
 * Name the backup something other than generic "dump" to prevent mistakes
-* Drop the QA database using the dropDatabase command (I believe you just run that command by itself when you're on the appropriate database). This is because mongorestore doesn't do deletes or updates.
+* Drop the local database using the dropDatabase command (I believe you just run that command by itself when you're on the appropriate database). This is because mongorestore doesn't do deletes or updates.
+* Note: for QA you have to run db.getCollectionNames().forEach(function(c) { if (c.indexOf("system.") == -1) db[c].drop(); }) because you can't drop DBs.
 * Restore the database from your local to QA:
 mongorestore -h proximus.modulusmongo.net -u user -p pass
   --authenticationDatabase dbId --db dbId path/to/dump
