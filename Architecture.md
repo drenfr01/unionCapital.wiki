@@ -6,5 +6,9 @@ Galaxy - runs our app server
 
 Google Analytics - tracks prod website traffic
 
+Kadira - ??? decomission
+
+Codeship - ??? decomission
+
 
 
